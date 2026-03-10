@@ -1,0 +1,272 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Friendship Anniversary</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Pacifico&family=Poppins:wght@300;500&display=swap" rel="stylesheet">
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:'Poppins',sans-serif;
+}
+
+body{
+
+background:linear-gradient(135deg,#ff758c,#ff7eb3);
+color:white;
+text-align:center;
+padding:20px;
+overflow-x:hidden;
+
+}
+
+.card{
+
+background:rgba(255,255,255,0.15);
+backdrop-filter:blur(12px);
+border-radius:20px;
+padding:25px;
+max-width:500px;
+margin:auto;
+box-shadow:0 10px 30px rgba(0,0,0,0.3);
+
+}
+
+h1{
+
+font-family:'Pacifico',cursive;
+font-size:26px;
+line-height:1.4;
+margin-bottom:10px;
+
+}
+
+.subwish{
+
+font-size:18px;
+margin-bottom:15px;
+color:#fff5f7;
+
+}
+
+.rose-container{
+
+display:grid;
+grid-template-columns:repeat(3,1fr);
+gap:10px;
+margin-top:15px;
+
+}
+
+.rose-btn{
+
+font-size:28px;
+padding:10px;
+border:none;
+border-radius:12px;
+background:white;
+cursor:pointer;
+transition:0.3s;
+
+}
+
+.rose-btn:hover{
+
+transform:scale(1.1);
+
+}
+
+.message{
+
+margin-top:15px;
+font-size:18px;
+min-height:40px;
+
+}
+
+.video-btn{
+
+margin-top:20px;
+padding:12px 25px;
+border:none;
+border-radius:25px;
+background:white;
+color:#ff4e50;
+cursor:pointer;
+
+}
+
+video{
+
+width:100%;
+margin-top:15px;
+border-radius:15px;
+
+}
+
+.gallery{
+
+margin-top:35px;
+
+}
+
+.gallery h2{
+
+font-family:'Pacifico',cursive;
+margin-bottom:15px;
+
+}
+
+.photo-grid{
+
+display:grid;
+grid-template-columns:repeat(2,1fr);
+gap:10px;
+
+}
+
+.photo-grid img{
+
+width:100%;
+border-radius:15px;
+box-shadow:0 5px 15px rgba(0,0,0,0.3);
+
+}
+
+@media (min-width:600px){
+
+.photo-grid{
+
+grid-template-columns:repeat(3,1fr);
+
+}
+
+}
+
+.rose{
+
+position:fixed;
+top:-50px;
+font-size:22px;
+animation:fall linear infinite;
+
+}
+
+@keyframes fall{
+
+0%{transform:translateY(-50px)}
+100%{transform:translateY(110vh)}
+
+}
+
+</style>
+</head>
+
+<body>
+
+<div class="card">
+
+<h1>
+
+Happy anniversary maru cutu cutu paru baby vandri bachu golu molu betu nani nani mumma princess wifuu 🫂🫂🫂🧿💕💕✨✨❤️❤️😘😘💫💫🫶🫶
+
+</h1>
+
+<div class="subwish">
+I love youu soo muchh betuu 🫂🧿🫶😘🫂🫂
+</div>
+
+<div class="rose-container">
+
+<button class="rose-btn" onclick="showMsg(0)">🌹</button>
+<button class="rose-btn" onclick="showMsg(1)">🌹</button>
+<button class="rose-btn" onclick="showMsg(2)">🌹</button>
+<button class="rose-btn" onclick="showMsg(3)">🌹</button>
+<button class="rose-btn" onclick="showMsg(4)">🌹</button>
+<button class="rose-btn" onclick="showMsg(5)">🌹</button>
+
+</div>
+
+<div id="msg" class="message"></div>
+
+<button class="video-btn" onclick="showVideo()">For You ❤️</button>
+
+<video id="video" controls style="display:none">
+<source src="video.mp4" type="video/mp4">
+</video>
+
+</div>
+
+<div class="gallery">
+
+<h2>Our Memories 📸</h2>
+
+<div class="photo-grid">
+
+<img src="WhatsApp Image 2026-01-08 at 11.59.40 AM (1).jpeg">
+<img src="WhatsApp Image 2026-01-08 at 11.59.40 AM (2).jpeg">
+<img src="WhatsApp Image 2026-01-08 at 3.59.32 PM.jpeg">
+<img src="WhatsApp Image 2026-01-08 at 11.59.40 AM.jpeg">
+<img src="photo2.jpg.jpeg">
+
+</div>
+
+</div>
+
+<script>
+
+let messages=[
+
+"I am lucky to have you in my life betu 😘🫂",
+
+"I promise we will always be together 🫂🧿",
+
+"Thank you so much for being in my life 💕🫶",
+
+"Thank you so much for correcting me ✨💕",
+
+"I am always with you betu in any situation 🫂🫂",
+
+"I love youuuu my Herzensmensch 🫶😘🧿"
+
+
+]
+
+function showMsg(i){
+
+document.getElementById("msg").innerText=messages[i]
+
+}
+
+function showVideo(){
+
+document.getElementById("video").style.display="block"
+
+}
+
+for(let i=0;i<25;i++){
+
+let rose=document.createElement("div")
+
+rose.className="rose"
+rose.innerHTML="🌹"
+
+rose.style.left=Math.random()*100+"%"
+rose.style.animationDuration=(3+Math.random()*5)+"s"
+
+document.body.appendChild(rose)
+
+}
+
+</script>
+
+</body>
+</html>
